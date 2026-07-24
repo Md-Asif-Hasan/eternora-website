@@ -219,7 +219,7 @@ export default function AgeSpritePreviewer() {
                 alt={`${selectedStage} ${gender}`}
                 onError={(e) => {
                   // Fallback image if specific combo filename differs
-                  e.target.src = '/assets/previews/Generated Image July 24, 2026 - 11_32AM.png';
+                  e.target.src = '/assets/age_sprites/youngadult_male_sunny.png';
                 }}
                 style={{
                   maxHeight: '360px',
