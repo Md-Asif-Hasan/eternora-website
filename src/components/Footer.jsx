@@ -29,10 +29,10 @@ export default function Footer() {
               A 2D pixel-art life simulation game built with Godot 4. Experience a complete life from infancy to old age in a vibrant sandbox world.
             </p>
             <div style={{ display: 'flex', gap: '12px' }}>
-              <a href="#" style={{ width: '38px', height: '38px', borderRadius: '10px', background: 'rgba(255,255,255,0.05)', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center' }}><Github size={18} /></a>
-              <a href="#" style={{ width: '38px', height: '38px', borderRadius: '10px', background: 'rgba(255,255,255,0.05)', color: '#38bdf8', display: 'flex', alignItems: 'center', justifyContent: 'center' }}><Twitter size={18} /></a>
-              <a href="#" style={{ width: '38px', height: '38px', borderRadius: '10px', background: 'rgba(255,255,255,0.05)', color: '#818cf8', display: 'flex', alignItems: 'center', justifyContent: 'center' }}><Discord size={18} /></a>
-              <a href="#" style={{ width: '38px', height: '38px', borderRadius: '10px', background: 'rgba(255,255,255,0.05)', color: '#ef4444', display: 'flex', alignItems: 'center', justifyContent: 'center' }}><Youtube size={18} /></a>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" style={{ width: '38px', height: '38px', borderRadius: '10px', background: 'rgba(255,255,255,0.05)', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center' }}><Github size={18} /></a>
+              <a href="#" target="_blank" rel="noopener noreferrer" style={{ width: '38px', height: '38px', borderRadius: '10px', background: 'rgba(255,255,255,0.05)', color: '#38bdf8', display: 'flex', alignItems: 'center', justifyContent: 'center' }}><Twitter size={18} /></a>
+              <a href="https://t.me/eternora_life_simulator" target="_blank" rel="noopener noreferrer" style={{ width: '38px', height: '38px', borderRadius: '10px', background: 'rgba(0,136,204,0.15)', color: '#29b6f6', display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 0 10px rgba(0,180,255,0.3)', border: '1px solid rgba(0,180,255,0.25)' }}><Discord size={18} /></a>
+              <a href="https://www.facebook.com/profile.php?id=61592330314261" target="_blank" rel="noopener noreferrer" style={{ width: '38px', height: '38px', borderRadius: '10px', background: 'rgba(24,119,242,0.15)', color: '#64a0ff', display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 0 10px rgba(100,140,255,0.3)', border: '1px solid rgba(100,140,255,0.25)' }}><Youtube size={18} /></a>
             </div>
           </div>
 

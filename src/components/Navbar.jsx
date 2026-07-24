@@ -62,6 +62,17 @@ export default function Navbar() {
           <a href="#age-preview" style={{ color: 'var(--text-main)', textDecoration: 'none', fontWeight: 500, transition: 'color 0.2s' }}>Age Progression</a>
           <a href="#interactive-demo" style={{ color: 'var(--text-main)', textDecoration: 'none', fontWeight: 500, transition: 'color 0.2s' }}>Interactive Demo</a>
           <a href="#gallery" style={{ color: 'var(--text-main)', textDecoration: 'none', fontWeight: 500, transition: 'color 0.2s' }}>Gallery</a>
+          <a href="#community" style={{
+            color: '#29b6f6',
+            textDecoration: 'none',
+            fontWeight: 600,
+            transition: 'color 0.2s',
+            display: 'flex',
+            alignItems: 'center',
+            gap: '5px'
+          }}>
+            <span style={{ fontSize: '0.85em' }}>🌐</span> Community
+          </a>
           <a href="#download" className="btn-primary" style={{ padding: '10px 20px', fontSize: '0.9rem' }}>
             <Download size={16} /> Get Alpha Build
           </a>

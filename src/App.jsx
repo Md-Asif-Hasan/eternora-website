@@ -6,6 +6,7 @@ import AgeSpritePreviewer from './components/AgeSpritePreviewer';
 import InteractiveDemo from './components/InteractiveDemo';
 import MediaGallery from './components/MediaGallery';
 import DownloadSection from './components/DownloadSection';
+import CommunitySection from './components/CommunitySection';
 import Footer from './components/Footer';
 
 export default function App() {
@@ -19,6 +20,7 @@ export default function App() {
         <InteractiveDemo />
         <MediaGallery />
         <DownloadSection />
+        <CommunitySection />
       </main>
       <Footer />
     </div>
